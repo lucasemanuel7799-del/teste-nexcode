@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detetive de Sumiços Domésticos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="topo">
+        <h1>Delegacia Doméstica</h1>
+        <p>Mural de procurados dos objetos desaparecidos</p>
+      </header>
+
+      <section class="painel">
+        <h2>Registrar ocorrência</h2>
+        <form id="ocorrencia-form">
+          <label>
+            Objeto
+            <input type="text" id="objeto" name="objeto" required />
+          </label>
+
+          <label>
+            Último local
+            <input type="text" id="ultimo_local" name="ultimo_local" required />
+          </label>
+
+          <label>
+            Reportado por
+            <input type="text" id="reportado_por" name="reportado_por" />
+          </label>
+
+          <button type="submit">Registrar no mural</button>
+          <button type="button" id="cancelar-edicao" hidden>Cancelar edição</button>
+        </form>
+        <p id="status" aria-live="polite"></p>
+      </section>
+
+      <section>
+        <div class="mural-header">
+          <h2>Mural de procurados</h2>
+          <p id="aviso-api"></p>
+        </div>
+        <div id="mural" class="mural"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
