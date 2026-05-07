@@ -68,3 +68,4 @@ Regras:
 - atualização dinâmica por **polling** a cada 5 segundos
 # teste-nexcode
 # teste-nexcode
+# teste-nexcode
